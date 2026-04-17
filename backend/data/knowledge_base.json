@@ -1,0 +1,138 @@
+{
+  "faqs": [
+    {
+      "id": "faq-001",
+      "category": "accounts",
+      "question": "How do I open a new savings account?",
+      "answer": "You can open a new savings account online through our mobile app or website. Click 'Open Account', select 'Savings Account', provide your ID and proof of address, and complete the verification. Minimum opening deposit is $25."
+    },
+    {
+      "id": "faq-002",
+      "category": "accounts",
+      "question": "What are the different types of accounts available?",
+      "answer": "We offer: 1) Basic Savings Account (0.5% APY), 2) High-Yield Savings (4.25% APY, $1,000 min), 3) Checking Account (no minimum), 4) Premium Checking ($5,000 min, earns 0.10% APY), 5) Money Market Account (3.75% APY, $2,500 min), and 6) Certificate of Deposit (up to 5.0% APY)."
+    },
+    {
+      "id": "faq-003",
+      "category": "accounts",
+      "question": "How do I close my account?",
+      "answer": "To close your account, visit a branch with valid ID or call customer service at 1-800-555-BANK. Ensure all pending transactions are settled and the balance is withdrawn or transferred. There's no closing fee for accounts open more than 90 days."
+    },
+    {
+      "id": "faq-004",
+      "category": "cards",
+      "question": "How do I report a lost or stolen card?",
+      "answer": "Immediately call our 24/7 hotline at 1-800-555-LOST or use the mobile app to freeze your card instantly under 'Card Controls'. A replacement card will be mailed within 3-5 business days at no charge."
+    },
+    {
+      "id": "faq-005",
+      "category": "cards",
+      "question": "What credit cards do you offer?",
+      "answer": "We offer: 1) CashBack Rewards Card (2% cash back on all purchases), 2) Travel Rewards Card (3x points on travel & dining), 3) Secured Credit Card (for building credit, $200 min deposit), and 4) Business Platinum Card (customizable rewards)."
+    },
+    {
+      "id": "faq-006",
+      "category": "loans",
+      "question": "What are your current mortgage rates?",
+      "answer": "Current mortgage rates: 30-year fixed at 6.75% APR, 15-year fixed at 6.00% APR, 5/1 ARM starting at 5.50% APR. Rates vary based on credit score, down payment, and loan amount. Get a personalized quote through our website."
+    },
+    {
+      "id": "faq-007",
+      "category": "loans",
+      "question": "How do I apply for a personal loan?",
+      "answer": "Apply online, in-app, or at a branch. You'll need: valid ID, proof of income (last 2 pay stubs), SSN, and employment details. Personal loans range from $1,000 to $50,000 with terms of 12-60 months. Approval typically takes 1-2 business days."
+    },
+    {
+      "id": "faq-008",
+      "category": "digital_banking",
+      "question": "How do I set up online banking?",
+      "answer": "Visit our website and click 'Enroll in Online Banking'. Enter your account number, SSN, and email. Create a username and password, set up security questions, and enable two-factor authentication for added security."
+    },
+    {
+      "id": "faq-009",
+      "category": "digital_banking",
+      "question": "How do I send money using Zelle?",
+      "answer": "Log into mobile banking, tap 'Send Money with Zelle', enter the recipient's email or phone number and the amount. Money is typically delivered within minutes if the recipient is already enrolled. Daily limit is $2,500."
+    },
+    {
+      "id": "faq-010",
+      "category": "security",
+      "question": "What should I do if I suspect fraud on my account?",
+      "answer": "Immediately call our fraud hotline at 1-800-555-FRAUD (available 24/7). Lock your card via the mobile app, change your online banking password, and review recent transactions. We offer zero-liability protection for unauthorized transactions reported within 60 days."
+    },
+    {
+      "id": "faq-011",
+      "category": "fees",
+      "question": "What are your overdraft fees?",
+      "answer": "Our overdraft fee is $25 per transaction, with a maximum of 3 overdraft fees per day ($75 max). We offer Overdraft Protection linking to your savings account for a $10 transfer fee. You can also opt out of overdraft coverage entirely."
+    },
+    {
+      "id": "faq-012",
+      "category": "fees",
+      "question": "Do you charge ATM fees?",
+      "answer": "Using our network of 30,000+ ATMs is always free. Out-of-network ATM withdrawals incur a $2.50 fee. Premium Checking account holders get unlimited free ATM withdrawals everywhere, plus up to $10/month in ATM fee rebates."
+    },
+    {
+      "id": "faq-013",
+      "category": "transfers",
+      "question": "How do I set up a wire transfer?",
+      "answer": "Domestic wire transfers can be initiated online (up to $25,000) or at a branch (no limit). You'll need the recipient's bank name, routing number, account number, and name. Fee: $25 domestic, $45 international. Transfers complete same day if submitted before 4 PM ET."
+    },
+    {
+      "id": "faq-014",
+      "category": "investments",
+      "question": "Do you offer investment services?",
+      "answer": "Yes! We offer: 1) Self-directed brokerage accounts, 2) Managed portfolios (starting at $5,000), 3) IRAs (Traditional & Roth), 4) 529 Education Savings Plans. Schedule a free consultation with our financial advisors through the app or call 1-800-555-INVEST."
+    },
+    {
+      "id": "faq-015",
+      "category": "support",
+      "question": "What are your customer service hours?",
+      "answer": "Phone support: Mon-Fri 7AM-10PM ET, Sat-Sun 8AM-6PM ET. Chat support: 24/7. Branch hours vary by location — use our branch locator on the website. Our AI assistant (that's me!) is available 24/7 for instant help."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "High-Yield Savings Account",
+      "type": "savings",
+      "apy": "4.25%",
+      "min_balance": 1000,
+      "features": ["No monthly fee with $1,000 min balance", "FDIC insured up to $250,000", "Unlimited transfers", "Mobile check deposit"]
+    },
+    {
+      "id": "prod-002",
+      "name": "CashBack Rewards Credit Card",
+      "type": "credit_card",
+      "apr": "18.99% - 24.99%",
+      "annual_fee": 0,
+      "features": ["2% cash back on all purchases", "No annual fee", "0% intro APR for 15 months", "Free credit score monitoring"]
+    },
+    {
+      "id": "prod-003",
+      "name": "SmartStart Checking",
+      "type": "checking",
+      "apy": "0.01%",
+      "min_balance": 0,
+      "features": ["No minimum balance", "Free debit card", "Free online bill pay", "Early direct deposit (up to 2 days early)"]
+    }
+  ],
+  "mock_customer": {
+    "id": "cust-12345",
+    "name": "Alex Johnson",
+    "accounts": [
+      {"type": "Checking", "number": "****4521", "balance": 3450.75},
+      {"type": "Savings", "number": "****8832", "balance": 12680.50},
+      {"type": "Credit Card", "number": "****9014", "balance": -1250.00, "limit": 10000}
+    ],
+    "recent_transactions": [
+      {"date": "2026-04-15", "description": "Direct Deposit - Payroll", "amount": 2850.00, "account": "Checking"},
+      {"date": "2026-04-14", "description": "Amazon.com", "amount": -67.43, "account": "Credit Card"},
+      {"date": "2026-04-13", "description": "Whole Foods Market", "amount": -94.21, "account": "Checking"},
+      {"date": "2026-04-12", "description": "Transfer to Savings", "amount": -500.00, "account": "Checking"},
+      {"date": "2026-04-11", "description": "Netflix Subscription", "amount": -15.99, "account": "Credit Card"},
+      {"date": "2026-04-10", "description": "Gas Station", "amount": -52.30, "account": "Checking"},
+      {"date": "2026-04-09", "description": "Interest Payment", "amount": 4.38, "account": "Savings"}
+    ]
+  }
+}
